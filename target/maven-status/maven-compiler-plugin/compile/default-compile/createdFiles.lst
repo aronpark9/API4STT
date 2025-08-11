@@ -1,0 +1,7 @@
+com/example/payload_api/PayloadController.class
+com/example/payload_api/PayloadResponse.class
+com/example/payload_api/PayloadResponse$Result.class
+com/example/payload_api/PayloadRequest$Payload$LangFlag.class
+com/example/payload_api/PayloadRequest$Payload.class
+com/example/payload_api/PayloadRequest.class
+com/example/payload_api/PayloadApiApplication.class
